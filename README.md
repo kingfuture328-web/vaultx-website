@@ -1,1 +1,1 @@
-https://github.com/NEXORA/nexora-hackathon
+https://github.com/NEXORA/repo
