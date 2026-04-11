@@ -1,2 +1,1 @@
-# vaultx-website
-"VaultX - Secure, fun investment system website"
+https://github.com/NEXORA/nexora-hackathon
